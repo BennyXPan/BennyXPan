@@ -1,4 +1,4 @@
-# Hi, I'm Xinzhou Pan 👋
+# Hi, I'm BennyPan 👋
 
 [![潘新宙的产品与设计工作区 · 点击访问个人网站](./assets/workbench.svg)](https://bennykb0824-prog.github.io/)
 
