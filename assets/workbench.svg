@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="484" viewBox="0 0 1000 484" role="img" aria-labelledby="title desc">
+  <title id="title">Xinzhou Pan · Portfolio</title>
+  <desc id="desc">浅色终端，显示潘新宙的产品与设计工作区。点击进入个人网站。</desc>
+  <style>
+    text{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono","Courier New",monospace;fill:#455567;font-size:21px}
+    .top{font-size:16px;fill:#778696}
+    .cmd{fill:#2166b5;font-weight:600}
+    .ok{fill:#168260;font-weight:600}
+    .out{fill:#536376}
+    .launch{font-size:19px;fill:#2166b5;font-weight:600;letter-spacing:1.5px}
+    .hint{fill:#667789;font-size:17px}
+  </style>
+  <rect x="1.25" y="1.25" width="997.5" height="481.5" rx="19" fill="#fbfcfe" stroke="#d4dee7" stroke-width="2.5"/>
+  <path d="M20 2.5 H980 Q997.5 2.5 997.5 20 V54 H2.5 V20 Q2.5 2.5 20 2.5Z" fill="#eff3f7"/>
+  <path d="M2 54H998" stroke="#d4dee7" stroke-width="1.5"/>
+  <circle cx="29" cy="28" r="8" fill="#fd665e"/><circle cx="55" cy="28" r="8" fill="#f5bb46"/><circle cx="81" cy="28" r="8" fill="#47bc6d"/>
+  <text x="500" y="34" text-anchor="middle" class="top">xinzhou@studio  —  portfolio  —  zsh</text>
+  <text x="46" y="105"><tspan class="cmd">xinzhou@studio ~ % </tspan>whoami</text>
+  <text x="46" y="143" class="out">潘新宙 · AI Product Manager · UI/UX Designer</text>
+  <text x="46" y="201"><tspan class="cmd">xinzhou@studio ~ % </tspan>ls ./work</text>
+  <g>
+    <text x="46" y="240" class="ok">[ OK ]</text><text x="152" y="240">design/</text><text x="344" y="240" class="out">界面设计与交互原型</text>
+    <text x="46" y="278" class="ok">[ OK ]</text><text x="152" y="278">yingwu/</text><text x="344" y="278" class="out">映物 · 商品图 Agent</text>
+    <text x="46" y="316" class="ok">[ OK ]</text><text x="152" y="316">trace/</text><text x="344" y="316" class="out">拾证 · 需求评审台</text>
+  </g>
+  <text x="46" y="373"><tspan class="cmd">xinzhou@studio ~ % </tspan>open portfolio<tspan fill="#347dcc" dx="5">▌</tspan></text>
+  <path d="M46 400H954" stroke="#d9e2ec"/>
+  <text x="500" y="450" text-anchor="middle" class="launch">OPEN PORTFOLIO　·　访问个人网站 ↗</text>
+</svg>
