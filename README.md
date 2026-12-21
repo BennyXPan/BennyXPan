@@ -1,38 +1,52 @@
-[![Xinzhou Pan · AI Product Manager · 访问个人网站](./assets/portfolio.jpg)](https://bennykb0824-prog.github.io/)
+# Hi, I'm Xinzhou Pan 👋
 
-### 你好，我是潘新宙
+[![潘新宙的产品与设计工作区 · 点击访问个人网站](./assets/workbench.svg)](https://bennykb0824-prog.github.io/)
 
-我做了六年多 UI/UX 设计，现在是一名 AI 产品经理。我喜欢用能直接上手的原型，试出哪些步骤可以交给 AI，哪些决定应该留给人。
+<p align="center"><sub>点击上面的终端，进入我的个人网站。</sub></p>
 
-**[个人网站 ↗](https://bennykb0824-prog.github.io/)**　·　[项目作品](https://bennykb0824-prog.github.io/projects.html)　·　[关于我](https://bennykb0824-prog.github.io/about.html)　·　[联系我](https://bennykb0824-prog.github.io/contact.html)
+我是潘新宙，一名有 UI/UX 设计背景的 AI 产品经理。
 
-### 映物 · 商品图 Agent
+过去六年多，我为企业后台、App 和小程序设计界面与交互，也和开发一起搭建组件库。现在我喜欢把一个产品问题做成能直接上手的工具。在「映物」里，我把画幅和场景做成了直接可选的参数。在「拾证」里，我想让团队从一个优先级分数就能找回当初的用户原话。
 
-上传商品照片，选好画幅和场景，一次生成最多四张图。你可以逐张对比，挑出满意的版本下载。
+🌐 [个人网站](https://bennykb0824-prog.github.io/) · 🗂️ [作品集](https://bennykb0824-prog.github.io/projects.html) · ✉️ [Email](mailto:1285531153@qq.com)
 
-[在线使用 ↗](https://yingwu-product-agent.vercel.app/)　·　[查看生成示例](https://bennykb0824-prog.github.io/yingwu-product-agent/)　·　[源代码](https://github.com/bennykb0824-prog/yingwu-product-agent)
+---
 
-### 五个交互原型
+## ⭐ Featured projects
 
-- **[拾证](https://bennykb0824-prog.github.io/projects.html?id=trace)**　勾选不同的访谈原话，看看需求草稿里的验收条件如何变化。
-- **[回声](https://bennykb0824-prog.github.io/projects.html?id=echo)**　粘贴一组评论，按主题归类，再点开图表核对原文。
-- **[织序](https://bennykb0824-prog.github.io/projects.html?id=relay)**　给调研问题选渠道、分配样本量，导出一份可执行的任务清单。
-- **[听潮](https://bennykb0824-prog.github.io/projects.html?id=pulse)**　回放模拟直播，把观众反复追问的问题整理成主播提词卡。
-- **[造境](https://bennykb0824-prog.github.io/projects.html?id=tiles)**　用一句话搭出星星迷宫，移动墙壁，再亲自走一遍。
+📷 **[映物 · 商品图 Agent](https://github.com/bennykb0824-prog/yingwu-product-agent)**
 
-<details>
-<summary>原型的设计参考与实现</summary>
+用一张商品照尝试棚拍和人物使用场景。上传照片，选择画幅与场景，一次可以对比最多四张结果。
 
-五个原型均在浏览器内运行，使用本地规则或示例数据。每个项目页都写了我的设计思路。
+[在线使用](https://yingwu-product-agent.vercel.app/) · [生成示例](https://bennykb0824-prog.github.io/yingwu-product-agent/) · [设计过程](https://bennykb0824-prog.github.io/about.html#yingwu)
 
-| 原型 | 方向参考 |
-| --- | --- |
-| 拾证 | [PLA-yi / PM_Agent_Team](https://github.com/PLA-yi/PM_Agent_Team) |
-| 回声 | [PLA-yi / social-media-scraper](https://github.com/PLA-yi/social-media-scraper) |
-| 织序 | [PLA-yi / Social-Media-Scraper-Skills](https://github.com/PLA-yi/Social-Media-Scraper-Skills) |
-| 听潮 | [PLA-yi / LiveScope](https://github.com/PLA-yi/LiveScope) |
-| 造境 | [Innate-Labs / Noobi.ai](https://github.com/Innate-Labs/Noobi.ai) |
+🧩 **[拾证 · 需求评审台](https://github.com/bennykb0824-prog/bennykb0824-prog.github.io/tree/main/trace)**
 
-[查看原型源码](https://github.com/bennykb0824-prog/bennykb0824-prog.github.io/blob/main/js/studio.js)
+基于 [PM Agent Team](https://github.com/PLA-yi/PM_Agent_Team) 的报告组件二次开发。输入访谈原话和验收条件，调整投入估算，实时查看 RICE 排序变化，再导出评审单。
 
-</details>
+[打开评审台](https://bennykb0824-prog.github.io/projects.html?id=trace) · [查看改造记录](https://github.com/bennykb0824-prog/bennykb0824-prog.github.io/commit/5a83a06)
+
+🧪 **[交互实验室](https://bennykb0824-prog.github.io/projects.html)**
+
+四个独立编写的浏览器原型，使用本地规则和示例数据。每个页面都列出了参考来源与实现范围。
+
+[回声 · 评论洞察](https://bennykb0824-prog.github.io/projects.html?id=echo) · [织序 · 调研编排](https://bennykb0824-prog.github.io/projects.html?id=relay) · [听潮 · 直播问答](https://bennykb0824-prog.github.io/projects.html?id=pulse) · [造境 · 关卡设计](https://bennykb0824-prog.github.io/projects.html?id=tiles)
+
+---
+
+## ✍️ Product notes
+
+- [同一副耳机，怎样让买家分别看见材质和大小？](https://bennykb0824-prog.github.io/about.html#yingwu)
+- [当开发投入翻倍，需求优先级还一样吗？](https://bennykb0824-prog.github.io/about.html#prototype)
+- [从一张界面到一套设计规范](https://bennykb0824-prog.github.io/about.html#ux)
+
+---
+
+## About
+
+- AI 产品经理，关注生成式 AI、创作工具与人机交互
+- 六年多 UI/UX 设计经验，参与需求分析、原型设计、组件库搭建和上线验收
+- 华南师范大学 · 视觉传达设计专业
+- UI 中国认证设计师、首页推荐设计师
+
+[更多经历](https://bennykb0824-prog.github.io/about.html) · [联系我](https://bennykb0824-prog.github.io/contact.html)
