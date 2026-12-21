@@ -6,8 +6,6 @@
 
 我是潘新宙，一名有 UI/UX 设计背景的 AI 产品经理。
 
-过去六年多，我为企业后台、App 和小程序设计界面与交互，也和开发一起搭建组件库。现在我喜欢把一个产品问题做成能直接上手的工具。在「映物」里，我把画幅和场景做成了直接可选的参数。在「拾证」里，我想让团队从一个优先级分数就能找回当初的用户原话。
-
 🌐 [个人网站](https://bennykb0824-prog.github.io/) · 🗂️ [作品集](https://bennykb0824-prog.github.io/projects.html) · ✉️ [Email](mailto:1285531153@qq.com)
 
 ---
@@ -46,7 +44,7 @@
 
 - AI 产品经理，关注生成式 AI、创作工具与人机交互
 - 六年多 UI/UX 设计经验，参与需求分析、原型设计、组件库搭建和上线验收
-- 华南师范大学 · 视觉传达设计专业
+- 暨南大学 · 视觉传达设计专业
 - UI 中国认证设计师、首页推荐设计师
 
 [更多经历](https://bennykb0824-prog.github.io/about.html) · [联系我](https://bennykb0824-prog.github.io/contact.html)
