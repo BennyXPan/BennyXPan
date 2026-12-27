@@ -34,9 +34,9 @@
 
 ## ✍️ Product notes
 
-- [同一副耳机，怎样让买家分别看见材质和大小？](https://bennyxpan.github.io/about.html#yingwu)
-- [当开发投入翻倍，需求优先级还一样吗？](https://bennyxpan.github.io/about.html#prototype)
-- [从一张界面到一套设计规范](https://bennyxpan.github.io/about.html#ux)
+- [同一副耳机，你想让买家看到什么？](https://bennyxpan.github.io/about.html#yingwu)
+- [如果开发成本翻倍，优先级会变吗？](https://bennyxpan.github.io/about.html#prototype)
+- [把调研交给智能体之前，先说清什么？](https://bennyxpan.github.io/about.html#ux)
 
 ---
 
