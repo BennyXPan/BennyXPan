@@ -5,10 +5,10 @@
 [个人网站](https://bennyxpan.github.io/)　[作品集](https://bennyxpan.github.io/projects.html)　[联系我](https://bennyxpan.github.io/contact.html)
 
 <table>
-<tr><th width="960" align="left"><picture><img src="./assets/projects/terminal.svg" width="34" alt="" align="absmiddle"></picture> &nbsp;<samp>BennyPan@studio</samp> <code>~/work</code> <sub>点击展开</sub></th></tr>
+<tr><th width="960" align="left"><picture><img src="https://bennyxpan.github.io/assets/folders/terminal.svg" width="34" alt="" align="absmiddle"></picture> &nbsp;<samp>BennyPan@studio</samp> <code>~/work</code> <sub>点击展开</sub></th></tr>
 <tr><td>
 <details>
-<summary><picture><img src="./assets/projects/yunfan.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>yunfan/&nbsp;&nbsp;&nbsp;</samp> &nbsp; <strong>云帆</strong> · 办公助手</summary>
+<summary><picture><img src="https://bennyxpan.github.io/assets/folders/yunfan.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>yunfan/&nbsp;&nbsp;&nbsp;</samp> &nbsp; <strong>云帆</strong> · 办公助手</summary>
 
 把「我的报销到哪了」变成一条可追溯的审批记录。打开审批进度，查看当前处理人和已完成的步骤。
 
@@ -22,7 +22,7 @@
 </td></tr>
 <tr><td>
 <details>
-<summary><picture><img src="./assets/projects/localize.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>localize/&nbsp;</samp> &nbsp; <strong>跨境商品图翻译</strong></summary>
+<summary><picture><img src="https://bennyxpan.github.io/assets/folders/localize.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>localize/&nbsp;</samp> &nbsp; <strong>跨境商品图翻译</strong></summary>
 
 350 mL 的水杯，译完怎么变成了 3500 mL？切换站点，对照原图和成图，纠正规格后下载复核报告。
 
@@ -36,7 +36,7 @@
 </td></tr>
 <tr><td>
 <details>
-<summary><picture><img src="./assets/projects/shiyi.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>shiyi/&nbsp;&nbsp;&nbsp;&nbsp;</samp> &nbsp; <strong>拾忆</strong> · 个人知识库</summary>
+<summary><picture><img src="https://bennyxpan.github.io/assets/folders/shiyi.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>shiyi/&nbsp;&nbsp;&nbsp;&nbsp;</samp> &nbsp; <strong>拾忆</strong> · 个人知识库</summary>
 
 输入「水杯规格」，从命中的片段回到完整笔记。给值得重读的内容加星，或勾选一件读完就能做的事。
 
@@ -50,7 +50,7 @@
 </td></tr>
 <tr><td>
 <details>
-<summary><picture><img src="./assets/projects/playdraft.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>playdraft/</samp> &nbsp; <strong>游稿</strong> · 游戏创作</summary>
+<summary><picture><img src="https://bennyxpan.github.io/assets/folders/playdraft.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>playdraft/</samp> &nbsp; <strong>游稿</strong> · 游戏创作</summary>
 
 打开《珊瑚巡游》，改变需要收集的珍珠数量，再试玩一局。可以随时撤销改动，比较两版的节奏。
 
@@ -64,7 +64,7 @@
 </td></tr>
 <tr><td>
 <details>
-<summary><picture><img src="./assets/projects/draftline.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>draftline/</samp> &nbsp; <strong>定稿</strong> · 产品工作台</summary>
+<summary><picture><img src="https://bennyxpan.github.io/assets/folders/draftline.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>draftline/</samp> &nbsp; <strong>定稿</strong> · 产品工作台</summary>
 
 从一个想法开始，把需求整理成可以逐条确认的 PRD。修改功能范围，再核对技术方案和验收清单。
 
@@ -78,7 +78,7 @@
 </td></tr>
 <tr><td>
 <details>
-<summary><picture><img src="./assets/projects/kaigao.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>kaigao/&nbsp;&nbsp;&nbsp;</samp> &nbsp; <strong>开稿</strong> · 原型决策</summary>
+<summary><picture><img src="https://bennyxpan.github.io/assets/folders/kaigao.svg" width="36" height="36" alt="" align="absmiddle"></picture> &nbsp; <samp>kaigao/&nbsp;&nbsp;&nbsp;</samp> &nbsp; <strong>开稿</strong> · 原型决策</summary>
 
 林医生今天约满，换个医生，还是改天再来？亲手试用两套预约流程，对照判断依据，再写下你的选择。
 
