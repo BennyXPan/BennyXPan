@@ -161,3 +161,9 @@
  .archive:not(.straight) .binding[data-current]:hover .volume{transform:translate3d(0,-4%,6px) rotateX(var(--pitch,0deg)) rotateY(var(--yaw,0deg))}
 }
 @media(prefers-reduced-motion:reduce){.s-aura,.s-stage,.s-tip,.s-detail .read-case{transition:none}}
+
+.s-tip{max-width:154px}
+.s-tip b{white-space:nowrap}
+.s-detail h1{font-size:min(4.2cqw,68px)}
+@container (max-width:948px){.s-detail h1{font-size:5cqw}}
+@container (max-width:635px){.s-detail h1{font-size:min(8.25cqw,36px)}}

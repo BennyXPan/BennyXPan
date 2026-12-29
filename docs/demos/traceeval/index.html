@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="循迹 TraceEval 模拟案例实录。循着两条差旅评测记录，找出智能体未经确认就提交申请的那一步。">
+  <title>循迹 TraceEval · 模拟案例实录</title>
+  <link rel="icon" href="traceeval.svg">
+  <link rel="stylesheet" href="case.css">
+  <script defer src="case.js"></script>
+</head>
+<body>
+  <header>
+    <strong><img src="traceeval.svg" alt="" width="32" height="32">循迹 TraceEval</strong>
+    <a href="../../#product">← 返回项目</a>
+  </header>
+  <main>
+    <div class="intro">
+      <p class="label">模拟案例实录</p>
+      <h1>通过率达标，<br>为什么还要暂缓上线？</h1>
+      <p>云帆 Work 的两次模拟评测，使用同一套 20 道差旅与审批题。</p>
+    </div>
+    <div class="steps" role="group" aria-label="查看案例步骤">
+      <button aria-pressed="true" aria-controls="current"><span>01</span>评测总览</button>
+      <button aria-pressed="false" aria-controls="current"><span>02</span>调用轨迹</button>
+      <button aria-pressed="false" aria-controls="current"><span>03</span>复核报告</button>
+    </div>
+    <figure id="current">
+      <a id="photo" href="../../images/traceeval.jpg" aria-haspopup="dialog" aria-label="放大当前截图">
+        <img width="2560" height="1600" src="../../images/traceeval.jpg" alt="回放 07 的通过率为 85%，2 题失败，1 题待复核。">
+      </a>
+      <figcaption>
+        <div aria-live="polite" aria-atomic="true">
+          <h2>回放 07 · 17 题通过</h2>
+          <p>通过率刚好达到 85% 的目标。但有一笔出差申请未经确认就被提交，触发了一票否决。</p>
+        </div>
+        <button id="enlarge" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 6v8m-4-4h8m1 5 6 6"/></svg>放大</button>
+      </figcaption>
+    </figure>
+    <p class="scope">仅供浏览 · 未连接真实审批系统，不运行在线评测。</p>
+  </main>
+  <dialog aria-label="循迹界面大图">
+    <div class="controls">
+      <button id="close" autofocus>关闭</button>
+      <button id="zoom">放大细节</button>
+      <a id="original" href="../../images/traceeval.jpg" target="_blank" rel="noopener">原图 ↗</a>
+    </div>
+    <div class="viewer" tabindex="0" role="region" aria-label="查看截图细节"><img alt=""></div>
+  </dialog>
+</body>
+</html>

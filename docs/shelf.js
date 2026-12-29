@@ -1,23 +1,14 @@
 // The shelf is a real set of links. CSS supplies the covers, paper edges and spines.
 (() => {
   const colors = {
-    shiyi:['#142b49','#ffe5a7','拾忆','LEO'],
+    leo:['#0f1831','#f4ede0','Leo','VOICE'],
     playdraft:['#f56a4f','#261534','游稿','PLAYDRAFT'],
-    yunfan:['#e7efe8','#164169','云帆','WORK'],
+    yunfan:['#e7efe8','#164169','云帆','WORK AGENT'],
     draftline:['#ac291c','#fff3cb','理稿','DRAFTLINE'],
     traceeval:['#0b4149','#ffdb94','循迹','TRACEEVAL'],
-    localize:['#ffd450','#2a221c','跨境工作台','LOCALIZE']
-  };
-  const blurbs={
-    shiyi:'用语音找回上次的练习记录，接着没讲清楚的地方继续练。',
-    playdraft:'从一句玩法开始，边试玩边改规则，做出自己的小游戏。',
-    yunfan:'把上新计划拆成运营排期和产品验收项，标出需要确认的决定。',
-    draftline:'从会议记录起草需求文档，对照原话找出冲突，补齐验收条件。',
-    traceeval:'回看模拟任务中智能体的每次操作，找出未经授权的提交。',
-    localize:'对照商品图和译文，核对规格，再按不同站点的尺寸导出。'
+    anshang:['#801615','#ffe2a3','案上有喜','DESK']
   };
   const pad=n=>String(n).padStart(2,'0');
-  const website='https://bennyxpan.github.io/';
   const arrow='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg>';
   let last=0, straight=false;
   window.mountShelf=(root,projects)=>{
@@ -27,7 +18,7 @@
     root.innerHTML=`
       <div class="archive" tabindex="-1" role="region" aria-label="项目书架" aria-roledescription="轮播">
         <div class="s-head">
-          <b>项目书架</b><button class="s-index" aria-haspopup="dialog">目录</button>
+          <button class="s-index" aria-haspopup="dialog">项目目录</button>
           <div class="s-toggle" role="group" aria-label="书架视图">
             <button title="斜列封面" aria-label="封面 Wave">封面</button>
             <button title="并排书脊" aria-label="书脊 Shelf">书脊</button>
@@ -39,9 +30,9 @@
         <div class="s-stage">
           ${projects.map((p,i)=>{
             const [c,ink,title,en]=colors[p.id];
-            return `<a class="binding" href="${website}" style="--seq:${(i+2)%6};--cloth:${c};--foil:${ink}" draggable="false" data-id="${p.id}" aria-label="${p.name}，打开个人网站">
+            return `<a class="binding" href="${p.demo}" style="--seq:${(i+2)%6};--cloth:${c};--foil:${ink}" draggable="false" data-id="${p.id}" aria-label="${p.name}，${p.action}">
               <span class="volume" aria-hidden="true">
-                <span class="jacket"><img draggable="false" src="editions/${p.id}.svg" alt=""></span>
+                <span class="jacket"><img draggable="false" src="editions/${p.id}.svg?v=3" alt=""></span>
                 <span class="backboard"><b>${title}</b>BP · ${pad(i+1)}</span>
                 <span class="spine"><b>${title}</b> ${en} <i>${pad(i+1)}</i></span>
                 <span class="fore-edge"></span><span class="page-top"></span><span class="page-base"></span>
@@ -50,7 +41,7 @@
           }).join('')}
         </div>
         <section class="spread" aria-label="项目内页" hidden></section>
-        <a class="s-tip" tabindex="-1" aria-hidden="true"><b></b><span>个人网站 ↗</span></a>
+        <a class="s-tip" tabindex="-1" aria-hidden="true"><b></b><span></span></a>
         <div class="s-rule" role="group" aria-label="选择项目">
           ${projects.map((p,i)=>`<button aria-label="选中${p.name}">${pad(i+1)}</button>`).join('')}
         </div>
@@ -107,7 +98,7 @@
           tagY=H/2+y-mix(normal*1.35,normal*(compact ? 1.55 : 1.87)+52);
         }
       }
-      const end=W-(compact ? 96 : 134);
+      const end=W-(compact ? 117 : 150);
       tip.style.transform='translate3d('+Math.min(end,Math.max(16,tagX))+'px,'+Math.max(62,tagY)+'px,0)';
     }
     function measure(){
@@ -135,10 +126,10 @@
       page.className='spread-paper';
       page.innerHTML=`<div class="leaf-copy">
         <small>${p.tag}</small><h2>${p.question}</h2>
-        <p>${blurbs[p.id]}</p><a href="#project/${p.id}">阅读案例 <span aria-hidden="true">→</span></a>
+        <p>${p.blurb}</p><a href="#project/${p.id}">阅读案例 <span aria-hidden="true">→</span></a>
         </div><a class="plate" href="#project/${p.id}" aria-label="查看${p.name}案例">
           <img alt="${p.name}产品演示" src="${p.img}"></a>
-        <div class="turnover" aria-hidden="true"><img alt="" src="editions/${p.id}.svg"></div>`;
+        <div class="turnover" aria-hidden="true"><img alt="" src="editions/${p.id}.svg?v=3"></div>`;
       inside.replaceChildren(page);
       page.classList.toggle('reverse',turn<0);
     }
@@ -149,8 +140,9 @@
         book.tabIndex=j===last?0:-1;
         marks[j].setAttribute('aria-pressed',String(j===last));
       }
-      title.href=tip.href=website;
-      scene.style.setProperty('--tint',['#3861bc','#db483d','#4e99c6','#dc6428','#009585','#d6a828'][last]);
+      title.href=tip.href=p.demo;
+      select('.s-tip span').textContent=p.action+' ↗';
+      scene.style.setProperty('--tint',['#3861bc','#db483d','#4e99c6','#dc6428','#009585','#b33420'][last]);
       if(reading)unfold(p);
       if(!motion.matches&&!drag?.moving) {
         const caption=select('.s-detail div:first-child');
@@ -158,9 +150,9 @@
         caption.animate([{transform:'translateY(8px)',opacity:.35},{transform:'none',opacity:1}],{duration:320,easing:'ease-out'});
       }
       title.textContent=p.name;
-      title.setAttribute('aria-label',p.name+'，打开个人网站');
+      title.setAttribute('aria-label',p.name+'，'+p.action);
       select('.s-meta').innerHTML=`<b>${pad(last+1)} / ${pad(n)}</b>　${p.tag}　·　BENNYPAN`;
-      select('.s-detail p').textContent=blurbs[p.id];
+      select('.s-detail p').textContent=p.blurb;
       select('.s-tip b').textContent=p.name;
     }
     function move(i){

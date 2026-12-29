@@ -1,12 +1,12 @@
-<a href="https://bennyxpan.github.io/BennyXPan/#boot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./docs/profile/intro-still.svg"><img src="./docs/profile/intro.svg" width="100%" height="242" alt="Hi, I’m BennyPan. 潘新宙，AI 产品经理。进入 BennyPan OS"></picture></a>
+<a href="https://bennyxpan.github.io/BennyXPan/#about"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./docs/profile/intro-still.svg"><img src="./docs/profile/intro.svg" width="100%" height="222" alt="Hi, I’m BennyPan. 潘新宙，AI 产品经理。关于我"></picture></a>
 
-我做 AI 智能体和创作工具。哪些步骤可以交给 AI，哪些决定该留给人？判断产品能省多少时间时，我会把核对和返工的时间也算进去。
+我做 AI 智能体和创作工具。在 Leo 里，你可以查看、修改和删除助手的记忆。在循迹里，你可以逐步回看一次越权操作，找到本该停下来征求确认的那一步。
 
-[个人网站 ↗](https://bennyxpan.github.io/) · [关于我](https://bennyxpan.github.io/BennyXPan/#about) · [技能](https://bennyxpan.github.io/BennyXPan/#skills) · [工具](https://bennyxpan.github.io/BennyXPan/#tools)
+[个人网站 ↗](https://bennyxpan.github.io/) · [技能](https://bennyxpan.github.io/BennyXPan/#skills) · [工具](https://bennyxpan.github.io/BennyXPan/#tools)
 
-<a href="https://bennyxpan.github.io/BennyXPan/#product"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./docs/profile/archive-still.webp"><img src="./docs/profile/archive.webp" width="100%" alt="打开项目书架，翻阅六个案例与产品界面"></picture></a>
+<a href="https://bennyxpan.github.io/BennyXPan/#product"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./docs/profile/archive-still.webp"><img src="./docs/profile/archive.webp" width="100%" alt="打开项目书架，浏览五项体验与循迹模拟实录"></picture></a>
 
-<p align="center"><a href="https://bennyxpan.github.io/BennyXPan/#project/shiyi">拾&#8288;忆</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/BennyXPan/#project/playdraft">游&#8288;稿</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/BennyXPan/#project/yunfan">云&#8288;帆</a>　<a href="https://bennyxpan.github.io/BennyXPan/#project/draftline">理&#8288;稿</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/BennyXPan/#project/traceeval">循&#8288;迹</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/BennyXPan/#project/localize">跨&#8288;境&#8288;工&#8288;作&#8288;台</a></p>
+<p align="center"><a href="https://bennyxpan.github.io/leo-orbit/" title="Leo · 打开 Leo">Leo</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/work/playdraft/" title="游稿 Playdraft · 进入试玩">游&#8288;稿</a>&#8288;　&#8288;<a href="https://yunfan-work-preview.vercel.app/" title="云帆 Work Agent · 体验访客版">云&#8288;帆&nbsp;Work&nbsp;Agent</a>　<a href="https://bennyxpan.github.io/BennyXPan/demos/draftline/" title="理稿 Draftline · 体验理稿">理&#8288;稿</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/BennyXPan/demos/traceeval/" title="循迹 TraceEval · 查看模拟实录">循&#8288;迹&#8288;实&#8288;录</a>&#8288;　&#8288;<a href="https://guanshe-h5.vercel.app/" title="案上有喜 · 查看工位示例">案&#8288;上&#8288;有&#8288;喜</a></p>
 
 ### Codex 技能
 
