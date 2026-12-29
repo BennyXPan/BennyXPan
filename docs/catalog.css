@@ -1,0 +1,328 @@
+/* Catalog and calculators share one scale. Keep these rules after forms.css. */
+main:has(> :is(.bp-lib,.tool-form)) {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  align-content:start;
+}
+.bp-lib, main .tool-form {
+  --ink:#1d1d1f;
+  --blue:#0066cc;
+  --faded:#5e5e63;
+  --line:#e0e0e3;
+  --paper:#f5f5f7;
+  --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+  width:100%;
+  min-width:0;
+  max-width:1190px;
+  margin:0 auto;
+  padding:clamp(27px,5.8vh,72px) clamp(18px,4vw,70px) clamp(18px,2.25vh,42px);
+  color:var(--ink);
+  font-family:var(--sans);
+  overflow-wrap:anywhere;
+  container-type:inline-size;
+}
+.bp-lib :is(h1,h2,h3,h4,p), main .tool-form h1 {margin:0}
+.bp-lib h1, main .tool-form h1 {
+  font-size:clamp(29px,4.1cqw,48px);
+  font-weight:650;
+  letter-spacing:-.035em;
+  line-height:1.2;
+}
+.bp-lib h2, main .tool-form h2 {
+  font-size:clamp(19px,2.1cqw,23px);
+  line-height:1.35;
+  letter-spacing:-.018em;
+  font-weight:600;
+}
+.bp-lib p, main .tool-form p {color:var(--faded);line-height:1.64;font-size:16px}
+.bp-lib .bp-heading p, main .tool-form .tf-intro {
+  max-width:38em;
+  font-size:clamp(16px,1.7cqw,19px);
+  line-height:1.55;
+  margin-top:12px;
+}
+.bp-lib :is(a,button),main .tool-form button {
+  cursor:pointer;
+  transition:background-color .18s ease,color .18s ease,border-color .18s ease;
+}
+.bp-lib :is(a,button):focus-visible,main .tool-form :is(button,input,select,textarea):focus-visible {
+  outline:3px solid var(--blue);
+  outline-offset:3px;
+}
+.bp-lib :is(a,button):active,main .tool-form button:active {opacity:.7}
+.bp-lib :is(.bp-links a,.download,.bp-return,.bp-open,button) {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:44px;
+  color:var(--blue);
+  font:500 15px/1.35 var(--sans);
+  border:none;
+  background:none;
+  padding:0;
+}
+.bp-lib .bp-glyph {
+  width:1.15em;
+  height:1.15em;
+  display:block;
+  padding:0;
+  flex:none;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linejoin:round;
+  stroke-linecap:round;
+  background:none;
+}
+.bp-lib h2 .bp-glyph, .bp-lib .bp-open .bp-glyph {
+  width:.88em;
+  height:.88em;
+  color:var(--blue);
+  stroke:currentColor;
+  background:transparent;
+  transition:transform .18s ease;
+}
+.bp-lib :is(.skill-link,.tool-link):is(:hover,:focus-visible) :is(h2,.bp-open) .bp-glyph {transform:translateX(3px)}
+.bp-lib :is(.bp-links a,.download,.bp-return,button):hover {text-decoration:underline;text-underline-offset:.2em}
+.bp-lib :is(.tool-list,.skill-list) {
+  display:grid;
+  margin-top:clamp(25px,4.1vh,46px);
+  border:0;
+  column-gap:clamp(22px,5cqw,68px);
+}
+.bp-lib .skill-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+.bp-lib .skill-row {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  position:relative;
+  padding:clamp(16px,2.35vh,30px) 0 clamp(7px,1.2vh,16px);
+  border-top:1px solid var(--line);
+  background:none;
+  gap:0;
+  --inset:54px;
+}
+.bp-lib :is(.skill-link,.tool-link) {
+  display:block;
+  padding:0;
+  color:var(--ink);
+  text-decoration:none;
+  border:0;
+  background:transparent;
+}
+.bp-lib .skill-link {
+  position:relative;
+  flex:auto;
+  width:100%;
+  padding-left:var(--inset);
+}
+.bp-lib .skill-link>.bp-glyph {
+  position:absolute;
+  top:0;
+  left:0;
+  width:35px;
+  height:35px;
+  stroke-width:1.45;
+}
+.bp-lib :is(.skill-link,.tool-link) h2 {
+  display:flex;
+  align-items:center;
+  gap:.22em;
+  min-height:0;
+  padding:0;
+  transition:color .18s ease;
+}
+.bp-lib :is(.skill-link,.tool-link):is(:hover,:focus-visible) h2 {color:var(--blue)}
+.bp-lib :is(.skill-link,.tool-link) p {font-size:16px;margin-top:7px;line-height:1.58;text-wrap:balance}
+.bp-lib .skill-row .download {
+  position:static;
+  margin:3px 0 0 var(--inset);
+  font-size:14px;
+  font-weight:500;
+}
+
+/* Three live tools, with examples kept separate from the empty form state. */
+.bp-lib .tool-list {grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3cqw}
+.bp-lib .tool-link {
+  display:grid;
+  grid-template-rows:auto 1fr auto auto;
+  gap:0;
+  align-items:start;
+}
+.bp-lib .tool-link p {margin-top:10px}
+.bp-lib .bp-preview {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  justify-content:center;
+  background:var(--paper);
+  padding:clamp(22px,5.4vh,64px) 10px;
+  margin:clamp(18px,3vh,40px) 0 8px;
+  border-radius:22px;
+  font-size:14px;
+  line-height:1.5;
+  color:var(--faded);
+}
+.bp-lib .bp-preview strong {
+  font-size:clamp(21px,2.65cqw,32px);
+  font-weight:600;
+  letter-spacing:-.025em;
+  color:var(--ink);
+  margin-top:5px;
+}
+.bp-lib .bp-chart {
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+  height:72px;
+  margin-bottom:23px;
+  gap:7px;
+  transition:translate .22s ease;
+}
+.bp-lib .bp-scope i {width:20px;background:var(--blue);border-radius:5px}
+.bp-lib .bp-scope i:nth-child(2) {background:#88baf7}
+.bp-lib .bp-scope i:nth-child(3) {background:#4392ee}
+.bp-lib .bp-specs i {
+  width:39px;
+  height:70px;
+  border-radius:4px 4px 9px 9px;
+  border:2px solid var(--blue);
+  background:linear-gradient(to top,#b0d3ff 72%,transparent 72%);
+  position:relative;
+}
+.bp-lib .bp-specs i::after {
+  content:"";
+  display:block;
+  position:absolute;
+  inset:7px 0 7px auto;
+  width:8px;
+  background:repeating-linear-gradient(var(--blue) 0 1.5px,transparent 1.5px 10px);
+}
+.bp-lib .bp-evals {
+  width:72px;
+  border:11px solid #d3d5db;
+  border-top-color:var(--blue);
+  border-right-color:var(--blue);
+  border-radius:50%;
+  transform:rotate(45deg);
+}
+.bp-lib .tool-link:is(:hover,:focus-visible) .bp-chart {translate:0 -3px}
+.bp-lib .bp-open {justify-self:start;gap:2px;font-size:16px}
+
+/* Skill guide. */
+.bp-lib.instructions .bp-heading {
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:18px 28px;
+  align-items:center;
+}
+.bp-lib.instructions .bp-heading>div:first-child {flex:1 1 420px;min-width:0}
+.bp-lib .bp-links {display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.bp-lib .bp-links .download,main .tool-form .actions .primary {
+  background:var(--blue);
+  color:white;
+  min-height:44px;
+  padding-inline:20px;
+  border-radius:24px;
+  border:0;
+  text-decoration:none;
+  font-size:15px;
+  font-weight:500;
+  box-shadow:none;
+}
+.bp-lib .bp-links .download:hover,main .tool-form .actions .primary:hover {background:#0059b3}
+.bp-lib .bp-panes {
+  display:grid;
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.1fr);
+  align-items:start;
+  gap:clamp(25px,5cqw,65px);
+  border-top:1px solid var(--line);
+  margin-top:clamp(20px,3.6vh,42px);
+  padding-top:clamp(22px,3.6vh,42px);
+}
+.bp-lib .bp-panes code {color:var(--ink);background:var(--paper);font:14px/1.5 var(--mono);padding:2px 4px;border-radius:4px}
+.bp-lib .bp-panes p {margin-top:13px;color:#434346}
+.bp-lib .bp-example {margin-top:22px;padding:13px 24px 24px;border-radius:18px;background:var(--paper)}
+.bp-lib .bp-example header {display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;justify-content:space-between}
+.bp-lib .bp-example h3 {font-size:17px;font-weight:600}
+.bp-lib .bp-example #prompt {white-space:pre-line;margin-top:6px}
+.bp-lib .bp-example #copied {font-size:14px;color:#136740}
+.bp-lib .bp-example #copied:empty {margin:0}
+.bp-lib .bp-return {margin-top:18px}
+.bp-lib #read table {border-collapse:collapse;font-size:15px;line-height:1.5;width:100%;margin:16px 0 0}
+.bp-lib #read th,.bp-lib #read td {padding:10px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.bp-lib #read th {font-weight:600;background:var(--paper)}
+.bp-lib #read td {color:#424245}
+.bp-lib #read strong {font-weight:600;color:var(--ink)}
+.bp-lib #read :is(h3,h4,ul) {margin-top:18px}
+
+/* Calculator detail. */
+main .tool-form .kicker {display:none}
+main .tool-form .tf-layout {margin-top:clamp(20px,3.6vh,42px);padding-top:clamp(18px,3.6vh,42px)}
+main .tool-form .tf-hint {font-size:15px}
+main .tool-form .tf-note {font-size:14px}
+main .tool-form .tf-result {border:0;background:var(--paper);padding:clamp(18px,2.8cqw,32px);border-radius:20px}
+main .tool-form .tf-result h2,main .tool-form .tf-field label {color:var(--ink)}
+main .tool-form .tf-answer :is(h3,p) {font-size:15px;color:#424245}
+main .tool-form .tf-answer .tf-empty {color:var(--faded)}
+main .tool-form .tf-answer .tf-key {font-size:clamp(19px,2.1cqw,23px);color:var(--ink);letter-spacing:-.01em}
+main .tool-form .tf-answer h3 {border-color:#d9d9dd;font-size:16px}
+main .tool-form :is(input,select,textarea) {border-color:#96969c;border-radius:10px}
+main .tool-form :is(.btn,.tf-head .btn) {
+  border:0;
+  background:#f1f2f5;
+  color:var(--blue);
+  border-radius:23px;
+  padding:0 16px;
+  box-shadow:none;
+  font:500 15px var(--sans);
+}
+main .tool-form :is(.btn,.tf-head .btn):hover {background:#e9ecf0}
+main .tool-form .tf-add {border-radius:10px;border-color:#a6a6ac}
+main .tool-form .tf-status {color:var(--blue)}
+@container (max-width:490px) {
+  main .tool-form .tf-row .tf-remove {top:3px}
+  main .tool-form .tf-row:first-child .tf-remove {top:-9px}
+}
+@media (max-width:740px) {
+  .bp-lib,main .tool-form {padding-top:26px}
+}
+
+@container (max-width:790px) {
+  .bp-lib .skill-list, .bp-lib .tool-list, .bp-lib .bp-panes {grid-template-columns:1fr}
+  .bp-lib .skill-row {--inset:48px}
+  .bp-lib .skill-link>.bp-glyph {width:31px;height:31px}
+  .bp-lib .tool-link {
+    grid-template-columns:1fr minmax(205px,35%);
+    grid-template-rows:auto 1fr auto;
+    column-gap:25px;
+    border-top:1px solid var(--line);
+    padding:20px 0;
+  }
+  .bp-lib .bp-preview {grid-area:1/2/4/3;margin:0;padding:15px 8px;align-self:stretch}
+  .bp-lib .bp-open {margin-top:6px}
+  .bp-lib .bp-chart {display:none}
+  .bp-lib .bp-example {padding:13px 18px 20px}
+}
+@container (max-width:510px) {
+  .bp-lib .skill-row {--inset:0px;padding:20px 0 10px}
+  .bp-lib .skill-link h2 {padding-left:36px;min-height:28px}
+  .bp-lib .skill-link>.bp-glyph {width:26px;height:26px;top:1px}
+  .bp-lib .tool-link {display:block;padding:20px 0 12px}
+  .bp-lib .bp-preview {margin-top:15px;align-items:start;text-align:left;padding:15px 18px;border-radius:15px}
+  .bp-lib .bp-preview strong {font-size:19px;margin-top:1px}
+  .bp-lib .bp-links {gap:2px 14px}
+  .bp-lib .bp-links .download {padding-inline:13px}
+  .bp-lib .bp-links a {font-size:14px}
+  .bp-lib #read :is(table,tbody,tr) {display:block}
+  .bp-lib #read thead {position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+  .bp-lib #read tr {border-top:1px solid var(--line);padding:9px 0}
+  .bp-lib #read td {display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:7px;border:0;padding:4px 0}
+  .bp-lib #read td::before {content:attr(data-label);font-weight:600;color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce) {
+  .bp-lib :is(.skill-link,.tool-link):is(:hover,:focus-visible) :is(h2,.bp-open) .bp-glyph {transform:none}
+  .bp-lib .tool-link:is(:hover,:focus-visible) .bp-chart {translate:none}
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-label="PRD 证据复核">
+<style>
+:root{--ink:#1d1d1f;--muted:#565b65;--surface:#f5f5f7;--blue:#0066cc;--line:#e5e6e9;--icon:#1562c7;--thin:#a2b6d7;--glass:#fff}
+@media(prefers-color-scheme:dark){:root{--ink:#f5f5f7;--muted:#b5bac5;--surface:#1a1e25;--blue:#6fb5ff;--line:#353a42;--icon:#85bfff;--thin:#496897;--glass:#2e333e}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;fill:var(--ink);font-size:16px;font-weight:600}
+.m{fill:var(--muted);font-size:14px;font-weight:400}.blue{fill:var(--blue)}.mono{font-family:Menlo,Consolas,monospace;font-size:12px;font-weight:500}
+
+ .narrow{display:none}
+ @media(max-width:289px){.regular{display:none}.narrow{display:inline}}
+ @media(max-width:150px){.narrow text{font-size:13px}}
+ </style>
+ <rect y="3" width="100%" height="82" rx="14" fill="var(--surface)"/>
+ <defs><g id="glyph" fill="none" stroke="var(--icon)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8.5 11h6M8.5 15.5l2.4 2.3 4.5-4.6"/></g></defs>
+ <g class="regular"><circle cx="38" cy="44" r="21" fill="var(--glass)"/>
+ <g transform="translate(26 32)"><path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8.5 11h6M8.5 15.5l2.4 2.3 4.5-4.6" fill="none" stroke="var(--icon)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><text x="72" y="40" >PRD 证据复核</text><text x="72" y="62" class="m" style="font-size:13px">核对需求原文与评审结论</text>
+ <svg x="100%" overflow="visible"><path d="M-28 39l5 5-5 5" stroke="var(--muted)" stroke-width="1.5" fill="none"/></svg></g>
+ <g class="narrow"><g transform="translate(13 17)"><path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8.5 11h6M8.5 15.5l2.4 2.3 4.5-4.6" fill="none" stroke="var(--icon)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><text x="13" y="65" >PRD 证据复核</text><svg x="100%" overflow="visible"><path d="M-22 24l4 4-4 4" stroke="var(--muted)" stroke-width="1.5" fill="none"/></svg></g></svg>
