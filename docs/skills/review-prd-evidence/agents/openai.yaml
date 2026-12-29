@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD 证据复核"
+  short_description: "对照需求文档和原始记录，指出最影响用户操作的分歧，给出可验收的修改建议"
+  default_prompt: "用 $review-prd-evidence 核对这份 PRD 与会议纪要，把依据、分歧和验收建议分开。"

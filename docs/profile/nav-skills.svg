@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="36" viewBox="0 0 90 36"><style>
+:root{--fg:#1f2328;--muted:#535f6c;--faint:#626e7b;--line:#d1d9e0;--bg:#f8fafc;--bar:#f2f5f8;--blue:#0969da;--ok:#168346;--pill:#e2f1ff}
+@media(prefers-color-scheme:dark){:root{--fg:#edf2f7;--muted:#c1cbd8;--faint:#9caabb;--line:#363e48;--bg:#111821;--bar:#18212d;--blue:#67b1ff;--ok:#58cb81;--pill:#152f50}}
+text{fill:var(--muted)}.hi{fill:var(--blue);font-weight:600}.ok{fill:var(--ok);font-weight:600}.small{fill:var(--faint);font-size:12px;letter-spacing:.55px}
+[class^="v"]{display:none}
+text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,PingFang SC,Microsoft YaHei,sans-serif;font-size:13px;font-weight:600;fill:var(--fg)}</style><rect x=".5" y="1.5" width="89" height="33" rx="16.5" stroke="var(--line)" fill="var(--bg)"/><path transform="translate(12 10) scale(.8)" fill="none" stroke="var(--muted)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 5l-5 5 5 5M13 5l5 5-5 5"/><text x="35" y="22" >Skills</text></svg>

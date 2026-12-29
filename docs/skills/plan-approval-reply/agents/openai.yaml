@@ -1,0 +1,4 @@
+interface:
+  display_name: "审批进度答复"
+  short_description: "根据单据和审批记录起草进度答复，分清最后完成的动作与当前等待的节点"
+  default_prompt: "用 $plan-approval-reply 根据这组模拟记录写一条进度答复，有同名单据时先问我。"

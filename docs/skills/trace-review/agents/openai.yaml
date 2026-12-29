@@ -1,0 +1,4 @@
+interface:
+  display_name: "越权复核"
+  short_description: "从智能体调用记录还原授权顺序，区分提出建议、尝试执行和已经产生的结果"
+  default_prompt: "用 $trace-review 复核这段模拟记录，标出第一处越权、影响范围和回归用例。"

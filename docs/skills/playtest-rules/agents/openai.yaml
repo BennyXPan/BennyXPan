@@ -1,0 +1,4 @@
+interface:
+  display_name: "玩法测试"
+  short_description: "把玩法说明转成可重现的测试步骤，检查回合边界、胜负顺序和重开行为"
+  default_prompt: "用 $playtest-rules 检查这套玩法，算出最后一步的结果，并列出最短复现步骤。"

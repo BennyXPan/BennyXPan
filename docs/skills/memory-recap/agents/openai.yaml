@@ -1,0 +1,4 @@
+interface:
+  display_name: "练习复盘"
+  short_description: "回看一次练习的原答和追问，找出缺失的依据，设计下一轮练习"
+  default_prompt: "用 $memory-recap 复盘这段面试练习，引用原答，给我一道追问和过关标准。"
