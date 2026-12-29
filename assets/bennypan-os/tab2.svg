@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img"><title>Ask Benny</title><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;fill:#18202d}
+.dim{fill:#485669}
+.blue{fill:#165ed6}
+.mono{font-family:Menlo,Consolas,monospace}
+.surface{fill:#fff}
+.swap{display:none}
+@media(prefers-color-scheme:dark){
+ text{fill:#f4f6fa}
+ .dim{fill:#b8c5d8}
+ .blue{fill:#8bbdff}
+ .surface{fill:#0d1117}
+ .soft{fill:#161e2a}
+ .tint{fill:#1b2432}
+ .icon{stroke:#87baff}
+ .sep{stroke:#38485b}
+}
+</style><rect class="surface" width="100%" height="100%"/><style>@media(min-width:0px) and (max-width:75.99px){.layer0{display:inline}}</style><g class="swap layer0"><svg width="100%" height="100%" viewBox="0 0 46 44" preserveAspectRatio="xMinYMid meet"><text x="1" y="18" font-size="13" font-weight="580" class="" letter-spacing="0" text-anchor="start">Ask</text><text x="1" y="34" font-size="13" font-weight="580" class="" letter-spacing="0" text-anchor="start">Benny</text></svg></g><style>@media(min-width:76px) and (max-width:110.99px){.layer1{display:inline}}</style><g class="swap layer1"><svg width="100%" height="100%" viewBox="0 0 83 44" preserveAspectRatio="xMinYMid meet"><text x="2" y="28" font-size="15" font-weight="570" class="" letter-spacing="0" text-anchor="start">Ask Benny</text></svg></g><style>@media(min-width:111px){.layer2{display:inline}}</style><g class="swap layer2"><svg width="100%" height="100%" viewBox="0 0 126 44" preserveAspectRatio="xMinYMid meet"><g transform="translate(6 11) scale(.91)" fill="none" stroke="#326ed6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1ZM12 6v14"/></g><text x="37" y="28" font-size="16" font-weight="560" class="" letter-spacing="-0.25" text-anchor="start">Ask Benny</text></svg></g></svg>
