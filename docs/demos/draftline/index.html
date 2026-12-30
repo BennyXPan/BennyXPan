@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#0d0d0c" />
@@ -10,11 +11,10 @@
     <link rel="icon" href="./draftline-gold-299ca2c435-16.png" sizes="16x16" type="image/png" />
     <link rel="apple-touch-icon" href="./draftline-gold-299ca2c435-180.png" />
     <title>理稿 Draftline</title>
-    <link rel="stylesheet" href="./offline.css?v=09b95f17fd2464" />
-    <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+    <script type="module" crossorigin src="./offline.js?v=984710f636a000"></script>
+    <link rel="stylesheet" crossorigin href="./offline.css?v=1283412748b880">
   </head>
   <body style="margin: 0">
     <div id="root"></div>
-    <script src="./offline.js?v=30dd716626b781"></script>
   </body>
 </html>
