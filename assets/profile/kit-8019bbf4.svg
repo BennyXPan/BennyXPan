@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-label="AI 产品评审工具包"><style>
+:root{--ink:#192535;--dim:#526375;--blue:#175db3;--green:#11774c;--paper:#f8fafc;--strip:#f0f4f8;--line:#d8e0e8;--folder:#539bf5;--folder-dark:#2573d5;--accent:#9a4d09;--dot:#397bd0}
+@media(prefers-color-scheme:dark){
+  :root{--ink:#ecf2fb;--dim:#b1bece;--blue:#80b8ff;--green:#56d49c;--paper:#101720;--strip:#19222e;--line:#364351;--folder:#69afff;--folder-dark:#337bd2;--accent:#ffc47e;--dot:#76acff}
+}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;fill:var(--ink)}
+.mono{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+.muted{fill:var(--dim)}.prompt{fill:var(--blue);font-weight:600}.ok{fill:var(--green)}.arg{fill:var(--accent)}
+
+.label{font-size:15px;font-weight:500}
+.icon{stroke:var(--blue);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+@media(max-width:205px){.label{font-size:14px}.wide{display:none}.icon{transform:translate(-9px,0)}}
+@media(max-width:151px){.icon{display:none}.label{font-size:13px;transform:translateX(-38px)}}
+@media(max-width:126px){.label{font-size:12.5px}}
+@media(min-width:152px) and (max-width:205px){.label{transform:translateX(-12px)}}
+@media(max-width:165px){.label{font-size:13px}}@media(max-width:126px){.label{font-size:12px}}@media(max-width:206px){.label{letter-spacing:-.25px}}</style>
+<g class="icon"><g transform="translate(14 12) scale(.8)"><path d="M3 7L12 2L21 7V17L12 22L3 17ZM3 7L12 12L21 7M12 12V22M8 4.5L17 9.5"/></g></g>
+<text class="label" x="45" y="27">AI 产品评审工具包</text>
+<g class="wide"><svg x="100%" y="22" overflow="visible"><path d="M-30 6l12-12m-11 0h11V5" fill="none" stroke="var(--dim)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></g>
+<path d="M3 43.5H1000" stroke="var(--line)" /></svg>

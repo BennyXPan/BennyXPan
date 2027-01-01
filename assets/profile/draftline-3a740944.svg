@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-label="理稿 Draftline · 起草 PRD，核对需求冲突和验收条件"><style>
+:root{--ink:#192535;--dim:#526375;--blue:#175db3;--green:#11774c;--paper:#f8fafc;--strip:#f0f4f8;--line:#d8e0e8;--folder:#539bf5;--folder-dark:#2573d5;--accent:#9a4d09;--dot:#397bd0}
+@media(prefers-color-scheme:dark){
+  :root{--ink:#ecf2fb;--dim:#b1bece;--blue:#80b8ff;--green:#56d49c;--paper:#101720;--strip:#19222e;--line:#364351;--folder:#69afff;--folder-dark:#337bd2;--accent:#ffc47e;--dot:#76acff}
+}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;fill:var(--ink)}
+.mono{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+.muted{fill:var(--dim)}.prompt{fill:var(--blue);font-weight:600}.ok{fill:var(--green)}.arg{fill:var(--accent)}
+
+.name{font-weight:600;font-size:17px}.en{font-size:14px;fill:var(--dim);font-weight:400}.desc{font-size:15px;fill:var(--dim)}.num{font-size:12px}
+.slim,.small{display:none}
+@media (max-width:677px){.full{display:none}.slim{display:inline}}
+@media (max-width:494px){.slim,.num{display:none}.small{display:inline}.main{display:none}.desc{font-size:14px}.name{font-size:16px}.en{font-size:13px}}
+@media(max-width:271px){.en{font-size:12px}.desc{font-size:13px}}
+</style>
+<defs><g id="folder"><path d="M1 5Q1 3 3 3H9L12 6H21Q23 6 23 8V17Q23 20 20 20H4Q1 20 1 17Z" fill="var(--folder-dark)"/><path d="M1 8H23V18Q23 21 20 21H4Q1 21 1 18Z" fill="var(--folder)"/></g></defs>
+<text class="num muted mono" x="15" y="36">04</text>
+<g class="main"><use href="#folder" x="51" y="20"/><text class="name" x="92" y="38"><tspan>理稿</tspan><tspan class="mono en" dx="7">Draftline</tspan></text></g>
+<text class="desc full" x="40%" y="37">起草 PRD，核对需求冲突和验收条件</text>
+<text class="desc slim" x="275" y="37">起草 PRD，核对需求冲突</text>
+<g class="small"><use href="#folder" x="6" y="9"/><text class="name" x="40" y="25"><tspan>理稿</tspan><tspan class="mono en" dx="7">Draftline</tspan></text>
+<text class="desc" x="40" y="48">起草 PRD，核对需求冲突</text></g>
+<svg x="100%" y="32" overflow="visible"><path d="M-30 6l12-12m-11 0h11V5" fill="none" stroke="var(--dim)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg><path d="M0 63.5H1200" stroke="var(--line)"/></svg>

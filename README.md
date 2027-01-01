@@ -1,31 +1,33 @@
-<a href="https://bennyxpan.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./docs/profile/intro-still-5932514848.webp"><img src="./docs/profile/intro-ad66f6b222.webp" width="100%" alt="潘新宙 BennyPan · AI Product Manager · 进入个人网站"></picture></a>
+<a href="https://bennyxpan.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/terminal-still-fd7f5df6.svg"><img src="./assets/profile/terminal-a3a2082c.svg" width="100%" height="242" alt="潘新宙 BennyPan · AI Product Manager · 我做 AI 智能体和创作工具。我关心哪些事能交给 AI，哪些决定要留给人。访问个人网站"></picture></a>
 
-我做 AI 智能体和创作工具。我关心 AI 记住了什么，做了哪些决定，什么时候该停下来问你。在 Leo 里，你能修改助手的记忆。在循迹里，你能回看一次模拟审批，找到助手跳过确认的那一步。
+<p>
+<a href="https://bennyxpan.github.io/leo-orbit/"><img src="./assets/profile/leo-0bb0423d.svg" width="100%" height="64" alt="Leo · 用语音或键盘对话，查看和编辑记忆"></a><br>
+<a href="https://bennyxpan.github.io/work/playdraft/"><img src="./assets/profile/playdraft-d03068a1.svg" width="100%" height="64" alt="游稿 Playdraft · 修改游戏规则，直接试玩新版本"></a><br>
+<a href="https://yunfan-work-preview.vercel.app/"><img src="./assets/profile/yunfan-12ab7b55.svg" width="100%" height="64" alt="云帆 Work Agent · 用访客身份查差旅标准和审批进度"></a><br>
+<a href="https://bennyxpan.github.io/BennyXPan/demos/draftline/"><img src="./assets/profile/draftline-3a740944.svg" width="100%" height="64" alt="理稿 Draftline · 起草 PRD，核对需求冲突和验收条件"></a><br>
+<a href="https://bennyxpan.github.io/BennyXPan/demos/traceeval/"><img src="./assets/profile/traceeval-0eca9daa.svg" width="100%" height="64" alt="循迹 TraceEval · 模拟案例实录，回看智能体如何越权提交"></a><br>
+<a href="https://guanshe-h5.vercel.app/"><img src="./assets/profile/anshang-2bc949a7.svg" width="100%" height="64" alt="案上有喜 · 为桌面搭配颜色，生成工位好运签"></a>
+</p>
 
-[个人网站 ↗](https://bennyxpan.github.io/) · [项目库](https://bennyxpan.github.io/#projects) · [技能](https://bennyxpan.github.io/BennyXPan/#skills) · [工具](https://bennyxpan.github.io/BennyXPan/#tools)
+[个人网站](https://bennyxpan.github.io/) · [书架](https://bennyxpan.github.io/#homeProjects) · [项目库](https://bennyxpan.github.io/#projects) · [全部仓库](https://github.com/BennyXPan?tab=repositories)
 
-<a href="https://bennyxpan.github.io/#homeProjects"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./docs/profile/archive-still-74c28e17db.webp"><img src="./docs/profile/archive-e1b4746a52.webp" width="100%" alt="打开项目书架，翻阅 Leo、游稿 Playdraft、云帆 Work Agent、理稿 Draftline、循迹 TraceEval 和案上有喜"></picture></a>
+### [`~/skills`](https://bennyxpan.github.io/BennyXPan/#skills)  Codex 技能
 
-<p align="center"><a href="https://bennyxpan.github.io/leo-orbit/" title="Leo · 打开 Leo">Leo</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/work/playdraft/" title="游稿 Playdraft · 进入试玩">游&#8288;稿</a>&#8288;　&#8288;<a href="https://yunfan-work-preview.vercel.app/" title="云帆 Work Agent · 体验访客版">云&#8288;帆&nbsp;Work&nbsp;Agent</a>　<a href="https://bennyxpan.github.io/BennyXPan/demos/draftline/" title="理稿 Draftline · 体验理稿">理&#8288;稿</a>&#8288;　&#8288;<a href="https://bennyxpan.github.io/BennyXPan/demos/traceeval/" title="循迹 TraceEval · 查看模拟实录">循&#8288;迹&#8288;实&#8288;录</a>&#8288;　&#8288;<a href="https://guanshe-h5.vercel.app/" title="案上有喜 · 查看工位示例">案&#8288;上&#8288;有&#8288;喜</a></p>
+<p>
+<a href="https://bennyxpan.github.io/BennyXPan/#skill/review-prd-evidence"><img src="./assets/profile/review-prd-evidence-59b954f6.svg" alt="PRD 证据复核" width="49%" height="44"></a> <a href="https://bennyxpan.github.io/BennyXPan/#skill/check-listing-specs"><img src="./assets/profile/check-listing-specs-584d2621.svg" alt="商品图规格校验" width="49%" height="44"></a><br>
+<a href="https://bennyxpan.github.io/BennyXPan/#skill/plan-approval-reply"><img src="./assets/profile/plan-approval-reply-923f7906.svg" alt="审批进度答复" width="49%" height="44"></a> <a href="https://bennyxpan.github.io/BennyXPan/#skill/trace-review"><img src="./assets/profile/trace-review-3b00e9ee.svg" alt="越权复核" width="49%" height="44"></a><br>
+<a href="https://bennyxpan.github.io/BennyXPan/#skill/playtest-rules"><img src="./assets/profile/playtest-rules-5b242325.svg" alt="玩法测试" width="49%" height="44"></a> <a href="https://bennyxpan.github.io/BennyXPan/#skill/memory-recap"><img src="./assets/profile/memory-recap-7e3e0e30.svg" alt="练习复盘" width="49%" height="44"></a>
+</p>
 
-### Codex 技能
+### [`~/tools`](https://bennyxpan.github.io/BennyXPan/#tools)  实用工具
 
-[AI 产品评审工具包](https://bennyxpan.github.io/#tools) · 评审、验收、试点核算
+<p>
+<a href="https://bennyxpan.github.io/BennyXPan/#tool/scope"><img src="./assets/profile/scope-2e89965c.svg" alt="工作量汇总" width="49%" height="44"></a> <a href="https://bennyxpan.github.io/BennyXPan/#tool/specs"><img src="./assets/profile/specs-a9c33ce7.svg" alt="商品规格对照" width="49%" height="44"></a><br>
+<a href="https://bennyxpan.github.io/BennyXPan/#tool/evals"><img src="./assets/profile/evals-9578b4e0.svg" alt="测试通过率统计" width="49%" height="44"></a> <a href="https://bennyxpan.github.io/#tools"><img src="./assets/profile/kit-8019bbf4.svg" alt="AI 产品评审工具包" width="49%" height="44"></a>
+</p>
 
-<p align="center"><a href="https://bennyxpan.github.io/BennyXPan/#skill/review-prd-evidence"><img src="./docs/profile/review-prd-evidence.svg" width="49%" height="88" alt="PRD 证据复核 · 核对需求原文与评审结论"></a> <a href="https://bennyxpan.github.io/BennyXPan/#skill/check-listing-specs"><img src="./docs/profile/check-listing-specs.svg" width="49%" height="88" alt="商品图规格校验 · 查出译文和成图中的规格差异"></a><br>
-<a href="https://bennyxpan.github.io/BennyXPan/#skill/plan-approval-reply"><img src="./docs/profile/plan-approval-reply.svg" width="49%" height="88" alt="审批进度答复 · 根据记录起草审批回复"></a> <a href="https://bennyxpan.github.io/BennyXPan/#skill/trace-review"><img src="./docs/profile/trace-review.svg" width="49%" height="88" alt="越权复核 · 定位智能体越权的那一步"></a><br>
-<a href="https://bennyxpan.github.io/BennyXPan/#skill/playtest-rules"><img src="./docs/profile/playtest-rules.svg" width="49%" height="88" alt="玩法测试 · 把游戏规则变成测试步骤"></a> <a href="https://bennyxpan.github.io/BennyXPan/#skill/memory-recap"><img src="./docs/profile/memory-recap.svg" width="49%" height="88" alt="练习复盘 · 找出回答中缺少的依据"></a></p>
+### [`~/notes`](https://bennyxpan.github.io/#articles)  Ask Benny
 
-### 在线工具
-
-<p><a href="https://bennyxpan.github.io/BennyXPan/#tool/scope"><img src="./docs/profile/browser-scope.svg" width="100%" height="72" alt="工作量汇总 · 按优先级汇总任务人天"></a><br>
-<a href="https://bennyxpan.github.io/BennyXPan/#tool/specs"><img src="./docs/profile/browser-specs.svg" width="100%" height="72" alt="商品规格对照 · 找出两段文字中的数字差异"></a><br>
-<a href="https://bennyxpan.github.io/BennyXPan/#tool/evals"><img src="./docs/profile/browser-evals.svg" width="100%" height="72" alt="测试通过率统计 · 分清通过、失败与待定"></a></p>
-
-### Ask Benny
-
-[给 AI 一堆资料，为什么它还是答错？](https://bennyxpan.github.io/#articles/rag)
-
-[AI 怎么知道“苹果”是手机还是水果](https://bennyxpan.github.io/#articles/attention)
-
-[AI 味，是从哪一个字开始的](https://bennyxpan.github.io/#articles/voice)
+- [有了资料，AI 为什么还答错？](https://bennyxpan.github.io/#articles/rag)
+- [“苹果”是手机还是水果？](https://bennyxpan.github.io/#articles/attention)
+- [AI 味，从哪个字开始？](https://bennyxpan.github.io/#articles/voice)
